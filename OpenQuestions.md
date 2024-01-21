@@ -15,3 +15,7 @@ https://www.baeldung.com/java-langchain-basics
 
 **3. OPEN API key**
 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
+
+
+**4. LangChain equivalent in Java:**
+https://github.com/langchain4j/langchain4j
