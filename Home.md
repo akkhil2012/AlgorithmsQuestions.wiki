@@ -1,7 +1,7 @@
 Welcome to the AlgorithmsQuestions wiki!
 
 
-🚀 𝐀𝐰𝐞𝐬𝐨𝐦𝐞 𝐃𝐚𝐭𝐚 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐭𝐨 𝐬𝐭𝐚𝐫𝐭 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐩𝐨𝐫𝐭𝐟𝐨𝐥𝐢𝐨 👨‍💻
+1.🚀 𝐀𝐰𝐞𝐬𝐨𝐦𝐞 𝐃𝐚𝐭𝐚 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬 𝐭𝐨 𝐬𝐭𝐚𝐫𝐭 𝐛𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐩𝐨𝐫𝐭𝐟𝐨𝐥𝐢𝐨 👨‍💻
 
 Here are 9 Projects that you can add to your portfolio
 
@@ -62,7 +62,7 @@ Spark, Kafka
 [#python](https://www.linkedin.com/feed/hashtag/?keywords=python&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672) [#sql](https://www.linkedin.com/feed/hashtag/?keywords=sql&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672) [#cloud](https://www.linkedin.com/feed/hashtag/?keywords=cloud&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672) [#data](https://www.linkedin.com/feed/hashtag/?keywords=data&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672)
 
 
-2. System design:
+**2. System design:**
 ================
 
 1) AWS Scalability 101: https://lnkd.in/eU736g9Q
