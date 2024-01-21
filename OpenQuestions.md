@@ -1,1 +1,11 @@
 **1. Apache HTTPClient Vs RestTemplate as the REST API client library**
+
+**2. Use GenAI :**
+
+Auto generate the SQL query based on schema to:
+     Create reports on Catalog
+     Create queries on physical tables/views using curated assets in catalogs
+ 
+
+Auto-generate SQL Query based on schema (i) to create reports on WKC, or (ii) to create queries on physical tables/views using curated assets in WKC. As a collaborator who need to create the Custom reports and Dashboards on metadata in catalogs reporting DB; he can put the query requirements using Natural language ; say Chat interface and GenAI will provide the SQL Query based on the db schema; thus the queries can be used further to create custom reports using tools as TableU for instance.
+
