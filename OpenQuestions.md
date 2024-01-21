@@ -11,3 +11,7 @@ Auto-generate SQL Query based on schema (i) to create reports on WKC, or (ii) to
 
 Use LangChain:
 https://www.baeldung.com/java-langchain-basics
+
+
+**3. OPEN API key**
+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
