@@ -60,3 +60,39 @@ What you will learn:
 Spark, Kafka
 
 [#python](https://www.linkedin.com/feed/hashtag/?keywords=python&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672) [#sql](https://www.linkedin.com/feed/hashtag/?keywords=sql&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672) [#cloud](https://www.linkedin.com/feed/hashtag/?keywords=cloud&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672) [#data](https://www.linkedin.com/feed/hashtag/?keywords=data&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7044261436524572672)
+
+
+2. System design:
+================
+
+1) AWS Scalability 101: https://lnkd.in/eU736g9Q
+
+2) Actor Model at PayPal: https://lnkd.in/eqcb7MpP
+
+3) Distributed Counter: https://lnkd.in/eGwaA62J
+
+4) User Online Status Indicator: https://lnkd.in/eW77FXAh
+
+5) Scalability 101 from LinkedIn: https://lnkd.in/eEKMn28h
+
+6) Microservices vs Monolith: https://lnkd.in/e3EBtg_v
+
+7) Rate Limiting at Stripe: https://lnkd.in/g2aM5jxG
+
+8) Gaming Leaderboard: https://lnkd.in/edfTDq5R
+
+9) Real-Time Live Comments: https://lnkd.in/e8g3dZ2i
+
+10) How Uber Computes ETA: https://lnkd.in/eVKV2ePC
+
+11) URL Shortener: https://lnkd.in/evFTZVQq
+
+12) Slack Architecture: https://lnkd.in/eATMDjrK
+
+13) Zoom Architecture: https://lnkd.in/edidhxZw
+
+14) Pastebin: https://lnkd.in/eZpfaVjc
+
+15) Virtual Waiting Room Architecture: https://lnkd.in/eD3kPiPv
+
+16) How Does Netflix Work?: https://lnkd.in/ehqyWMiW
