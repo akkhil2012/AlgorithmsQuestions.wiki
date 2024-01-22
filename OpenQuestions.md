@@ -22,3 +22,6 @@ https://github.com/langchain4j/langchain4j
 
 
 **5. How to maintain scriots corresponding to DB versions/schema**
+
+**6. Must DO LLD**
+https://hashnode.com/@techlinks
