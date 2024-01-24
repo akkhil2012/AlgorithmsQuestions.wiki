@@ -99,7 +99,8 @@ Spark, Kafka
 
 
 =========
-when to use which Design Pattern:
+**when to use which Design Pattern:**
+
 𝟭. 𝗖𝗿𝗲𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗣𝗮𝘁𝘁𝗲𝗿𝗻𝘀
 🔹 Singleton: Use when a single instance of a class is needed. Some examples are logging and database connections.
 🔹 Factory Method: Decouple object creation from usage. For example, you create different types of database connections based on configuration.
