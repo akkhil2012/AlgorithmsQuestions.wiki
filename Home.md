@@ -142,3 +142,8 @@ Spark, Kafka
 🔹 Command: Encapsulate a request as an object. For example, I implement undo/redo functionality in text or image editor.
 🔹 State: Encapsulate state-specific behavior. For example, we are handling different states of a user interface element (e.g., enabled, disabled, selected).
 🔹 Template Method: Define the skeleton of an algorithm in operation, deferring some steps to subclasses and implementing a base class for unit testing with customizable setup and teardown steps.
+
+
+**eDiscovery Products:**
+https://github.com/ICIJ/extract?tab=readme-ov-file
+(Using Apache Tika)
