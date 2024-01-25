@@ -17,8 +17,7 @@ https://www.baeldung.com/java-langchain-basics
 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
 
 
-**4. LangChain equivalent in Java:**
-https://github.com/langchain4j/langchain4j
+
 
 
 **5. How to maintain scriots corresponding to DB versions/schema**
@@ -28,3 +27,11 @@ https://hashnode.com/@techlinks
 
 
 **7. when to use runtim getDeclaredConstructors as in extractor code**
+
+**8. TO DO:**
+====
+https://github.com/ctongfei/progressbar
+
+LangChain equivalent in Java:**
+https://github.com/langchain4j/langchain4j
+
