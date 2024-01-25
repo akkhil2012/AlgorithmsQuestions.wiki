@@ -31,6 +31,7 @@ https://hashnode.com/@techlinks
 **8. TO DO:**
 ====
 https://github.com/ctongfei/progressbar
+(MAKE YOUR OWN PROGRESS BAR)
 
 LangChain equivalent in Java:**
 https://github.com/langchain4j/langchain4j
