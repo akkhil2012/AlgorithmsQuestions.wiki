@@ -25,3 +25,6 @@ https://github.com/langchain4j/langchain4j
 
 **6. Must DO LLD**
 https://hashnode.com/@techlinks
+
+
+**7. when to use runtim getDeclaredConstructors as in extractor code**
