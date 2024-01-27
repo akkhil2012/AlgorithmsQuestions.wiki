@@ -38,3 +38,7 @@ https://github.com/langchain4j/langchain4j
 
 
 9. Implement the Bulk REST API? is it at server side? is calling using executor service a BULK api or no?
+
+
+10. stream: Batch processing:
+https://www.baeldung.com/java-stream-batch-processing
