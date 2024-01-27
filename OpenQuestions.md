@@ -36,3 +36,5 @@ https://github.com/ctongfei/progressbar
 LangChain equivalent in Java:**
 https://github.com/langchain4j/langchain4j
 
+
+9. Implement the Bulk REST API? is it at server side? is calling using executor service a BULK api or no?
