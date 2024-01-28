@@ -42,3 +42,6 @@ https://github.com/langchain4j/langchain4j
 
 10. stream: Batch processing:
 https://www.baeldung.com/java-stream-batch-processing
+
+
+11. Reactive Programming/ RxJava and Reative streams
