@@ -47,3 +47,7 @@ https://www.baeldung.com/java-stream-batch-processing
 11. Reactive Programming/ RxJava and Reative streams
 
 https://www.youtube.com/watch?v=bXcFCgQsvAE
+
+
+12 openscale:
+OpenText™ Axcelerate
